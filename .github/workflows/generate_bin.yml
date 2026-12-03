@@ -16,11 +16,11 @@ jobs:
       with:
         submodules: recursive
 
-  - name: Install Arm GNU Toolchain
-    uses: carlosperate/arm-none-eabi-gcc-action@v1
-  with:
-    release: '9-2020-q2'
-    
+    - name: Install Arm GNU Toolchain
+      uses: carlosperate/arm-none-eabi-gcc-action@v1
+      with:
+        release: '9-2020-q2'
+
     - name: make
       run: make
 
